@@ -3,7 +3,7 @@
 
 package:
   name: r-nam
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 8f5a4c685874dd5a52c8cb04d6aa2916f58471b18353e48815ca1c5b9a8ecae6
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
